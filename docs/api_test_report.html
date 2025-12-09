@@ -1,0 +1,30 @@
+
+    <html>
+    <head>
+        <title>API Test Report</title>
+        <style>
+            body { font-family: Arial, sans-serif; }
+            table { border-collapse: collapse; width: 100%; }
+            th, td { border: 1px solid #ddd; padding: 8px; }
+            th { background-color: #4CAF50; color: white; }
+            .PASS { background-color: #c8e6c9; }
+            .FAIL { background-color: #ffcdd2; }
+        </style>
+    </head>
+    <body>
+        <h2>API Test Report</h2>
+        <p><strong>Report Generated:</strong> 2025-12-09 13:20:52</p>
+        <p><strong>Start Time:</strong> 2025-12-09 13:20:51</p>
+        <p><strong>End Time:</strong> 2025-12-09 13:20:52</p>
+        <table>
+            <tr>
+                <th>Test Case</th>
+                <th>Status</th>
+                <th>HTTP Code</th>
+                <th>Response Snippet</th>
+            </tr>
+    <tr class='PASS'><td>Validate Token Generation</td><td>PASS</td><td>200</td><td></td></tr><tr class='PASS'><td>Validate Create And Fetch User</td><td>PASS</td><td>409</td><td></td></tr><tr class='PASS'><td>Validate Return All Users</td><td>PASS</td><td>200</td><td>[{&quot;email&quot;:&quot;user@example.com&quot;,&quot;username&quot;:&quot;user&quot;,&quot;full_name&quot;:&quot;user test&quot;,&quot;disabled&quot;:false,&quot;created_at&quot;:&quot;2024-06-27T23:13:49Z&quot;,&quot;id&quot;:3},{&quot;email&quot;:&quot;newuser1@test.com&quot;,&quot;username&quot;:&quot;newuser1&quot;,&quot;full_name&quot;:&quot;New </td></tr><tr class='FAIL'><td>Validate Return Single User</td><td>FAIL</td><td>404</td><td>{&quot;detail&quot;:&quot;Not Found&quot;}</td></tr><tr class='PASS'><td>Validate Create Post</td><td>PASS</td><td>201</td><td></td></tr><tr class='PASS'><td>Validate Return All Posts</td><td>PASS</td><td>200</td><td>[{&quot;title&quot;:&quot;Hello from auto_qcgplv at 1765276699&quot;,&quot;content&quot;:&quot;This is an automated test post content&quot;,&quot;public&quot;:true,&quot;id&quot;:1,&quot;created_at&quot;:&quot;2025-12-09T10:38:19Z&quot;,&quot;owner_id&quot;:13},{&quot;title&quot;:&quot;Hello from auto_dj</td></tr><tr class='PASS'><td>Validate Return Single Post</td><td>PASS</td><td>200</td><td>{&quot;title&quot;:&quot;My Post&quot;,&quot;content&quot;:&quot;This is content&quot;,&quot;public&quot;:true,&quot;id&quot;:7,&quot;created_at&quot;:&quot;2025-12-09T11:20:51Z&quot;,&quot;owner_id&quot;:8}</td></tr><tr class='PASS'><td>Invalid Token Login</td><td>PASS</td><td>401</td><td>{&quot;detail&quot;:&quot;Incorrect username or password&quot;}</td></tr><tr class='FAIL'><td>Invalid User Input</td><td>FAIL</td><td>N/A</td><td>&lt;Response [422]&gt;</td></tr><tr class='PASS'><td>Invalid Single User Lookup</td><td>PASS</td><td>404</td><td>{&quot;detail&quot;:&quot;Not Found&quot;}</td></tr><tr class='PASS'><td>Invalid Post Lookup</td><td>PASS</td><td>404</td><td>{&quot;detail&quot;:&quot;Post not found&quot;}</td></tr>
+        </table>
+    </body>
+    </html>
+    
