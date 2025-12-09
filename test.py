@@ -4,15 +4,11 @@ import string
 import datetime
 from html import escape
 
-# -------------------------
-# Configuration
-# -------------------------
+
 BASE_URL = "http://localhost:80"
 REPORT_FILE = "api_test_report.html"
 
-# -------------------------
-# Globals for storing data
-# -------------------------
+
 TOKEN = None
 USER = None
 POST = None
@@ -74,16 +70,16 @@ def get_single_post(token, post_id):
     response = requests.get(url, headers=headers)
     return response
 
-# -------------------------
+
 # Test Cases
-# -------------------------
+
 def run_tests():
     global TOKEN, USER, POST
     results = []
 
-    # -----------------
+  
     # Positive Cases
-    # -----------------
+
 
     # 1. Validate Token Generation
     token_resp = create_jwt_token("daniel1", "password1")
@@ -145,9 +141,9 @@ def run_tests():
         status = "PASS" if single_post_resp.status_code == 200 and single_post_resp.json()['id'] == POST['id'] else "FAIL"
         results.append(("Validate Return Single Post", status, single_post_resp.status_code, single_post_resp.text))
 
-    # -----------------
+
     # Negative Cases
-    # -----------------
+   
 
     # 8. Invalid Token Login
     rand_pass = generate_random_string()
@@ -220,8 +216,6 @@ def generate_html_report(results, start_time, end_time):
     with open(REPORT_FILE, "w") as f:
         f.write(html)
     print(f"HTML report generated: {REPORT_FILE}")
-
-
 
 
 if __name__ == "__main__":
